@@ -1,0 +1,37 @@
+{
+  "case": "LAB-RE-06",
+  "synthetic": true,
+  "notice": "Invented records only. No real process, file modification or network activity generated.",
+  "events": [
+    {
+      "time": "11:00",
+      "severity": "low",
+      "source": "training",
+      "event": "Synthetic sample registered"
+    },
+    {
+      "time": "11:01",
+      "severity": "medium",
+      "source": "simulation",
+      "event": "Unexpected file modification reported in synthetic telemetry"
+    },
+    {
+      "time": "11:02",
+      "severity": "high",
+      "source": "simulation",
+      "event": "Policy violation reported by simulated detector"
+    },
+    {
+      "time": "11:03",
+      "severity": "medium",
+      "source": "analyst",
+      "event": "Evidence review requested"
+    },
+    {
+      "time": "11:04",
+      "severity": "low",
+      "source": "analyst",
+      "event": "Training case documented"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "assets": [
+    {
+      "name": "demo-api",
+      "owner": "lab",
+      "data": "synthetic",
+      "exposure": "loopback"
+    },
+    {
+      "name": "demo-backup",
+      "owner": "lab",
+      "data": "synthetic",
+      "exposure": "private"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "severity": "low",
+    "event": "login success"
+  },
+  {
+    "id": 2,
+    "severity": "high",
+    "event": "repeated authentication failure"
+  },
+  {
+    "id": 3,
+    "severity": "medium",
+    "event": "unexpected configuration change"
+  }
+]

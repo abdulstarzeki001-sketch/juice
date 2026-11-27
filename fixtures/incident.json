@@ -1,0 +1,18 @@
+{
+  "id": "LAB-001",
+  "status": "simulated",
+  "events": [
+    {
+      "time": "09:01",
+      "event": "Repeated authentication failures"
+    },
+    {
+      "time": "09:02",
+      "event": "Account rate limited"
+    },
+    {
+      "time": "09:03",
+      "event": "Analyst notified"
+    }
+  ]
+}

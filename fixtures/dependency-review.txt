@@ -1,0 +1,4 @@
+Synthetic software inventory
+package-alpha: approved
+package-beta: review pending
+package-gamma: unsupported

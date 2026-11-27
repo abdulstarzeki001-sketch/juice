@@ -1,0 +1,6 @@
+Synthetic data register
+Purpose: training
+Data: invented identifiers
+Retention: 30 days
+Access: analyst
+Deletion procedure: missing

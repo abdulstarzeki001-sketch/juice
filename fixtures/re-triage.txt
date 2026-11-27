@@ -1,0 +1,4 @@
+TRAINING ONLY
+Evidence: re-sim-events.json
+Disposition: investigate, preserve records, assess confidence and scope.
+No real incident was detected.

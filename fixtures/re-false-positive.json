@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "alerts": [
+    {
+      "label": "A",
+      "classification": "confirmed training alert"
+    },
+    {
+      "label": "B",
+      "classification": "false positive"
+    },
+    {
+      "label": "C",
+      "classification": "needs review"
+    }
+  ]
+}

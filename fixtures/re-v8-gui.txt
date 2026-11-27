@@ -1,0 +1,3 @@
+Cutter: training file window observed in Xvfb.
+Ghidra: graphical startup window observed; main project window not confirmed by deadline.
+Previous Ghidra headless analysis and project save succeeded.

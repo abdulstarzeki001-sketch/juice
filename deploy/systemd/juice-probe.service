@@ -1,0 +1,11 @@
+[Unit]
+Description=STAR SOC local service availability sample
+[Service]
+Type=oneshot
+WorkingDirectory=%h/juice/soc
+ExecStart=/usr/bin/python3 %h/juice/soc/probe.py
+NoNewPrivileges=yes
+PrivateTmp=yes
+UMask=0077
+MemoryMax=64M
+TimeoutStartSec=20

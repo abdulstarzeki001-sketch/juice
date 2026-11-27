@@ -1,0 +1,22 @@
+{
+  "case": "LAB-DFIR-01",
+  "synthetic": true,
+  "events": [
+    {
+      "time": "09:00",
+      "action": "collect",
+      "actor": "analyst-A"
+    },
+    {
+      "time": "09:05",
+      "action": "hash",
+      "actor": "analyst-A"
+    },
+    {
+      "time": "09:10",
+      "action": "transfer",
+      "actor": "analyst-B"
+    }
+  ],
+  "control": "verify hash before and after transfer"
+}

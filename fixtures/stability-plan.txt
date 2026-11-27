@@ -1,0 +1,7 @@
+Acceptance plan
+Local endpoint returns HTTP 200
+Unknown paths denied
+Verify all training hashes
+Measure bounded concurrent reads
+Review service restarts
+Long-duration test: pending

@@ -1,0 +1,5 @@
+Example: parameterized query
+cursor.execute("SELECT id FROM users WHERE name = ?", (name,))
+
+Example: safe subprocess
+subprocess.run(["file", trusted_local_path], shell=False, timeout=5)

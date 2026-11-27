@@ -1,0 +1,4 @@
+Synthetic backup policy
+Daily local copy: yes
+Weekly offline copy: yes
+Last restore test: not performed

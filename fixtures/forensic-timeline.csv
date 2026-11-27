@@ -1,0 +1,4 @@
+timestamp,event,artifact
+09:00,created,training.txt
+09:04,modified,training.txt
+09:10,hash recorded,training.txt

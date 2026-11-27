@@ -1,0 +1,30 @@
+{
+  "case": "LAB-SOC-02",
+  "synthetic": true,
+  "events": [
+    {
+      "time": "10:00",
+      "severity": "low",
+      "source": "auth",
+      "event": "login success"
+    },
+    {
+      "time": "10:01",
+      "severity": "high",
+      "source": "auth",
+      "event": "repeated login failures"
+    },
+    {
+      "time": "10:02",
+      "severity": "high",
+      "source": "policy",
+      "event": "account restricted"
+    },
+    {
+      "time": "10:04",
+      "severity": "medium",
+      "source": "audit",
+      "event": "analyst notified"
+    }
+  ]
+}

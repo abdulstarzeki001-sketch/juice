@@ -1,0 +1,17 @@
+[Unit]
+Description=STAR Cyber Lab Local Training
+
+[Service]
+Type=simple
+WorkingDirectory=%h/juice
+ExecStart=/usr/bin/python3 %h/juice/server.py
+Restart=on-failure
+RestartSec=5s
+NoNewPrivileges=yes
+PrivateTmp=yes
+UMask=0077
+MemoryMax=128M
+TasksMax=16
+
+[Install]
+WantedBy=default.target

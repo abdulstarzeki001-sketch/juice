@@ -1,0 +1,5 @@
+Synthetic service trust boundaries
+Browser -> local API -> synthetic database
+Control: authentication
+Control: least privilege
+Missing: audit trail

@@ -1,0 +1,5 @@
+2026-01-01T09:00:00Z INFO login_success user=analyst src=192.0.2.10
+2026-01-01T09:01:00Z WARN login_failed user=demo src=198.51.100.20
+2026-01-01T09:01:04Z WARN login_failed user=demo src=198.51.100.20
+2026-01-01T09:01:08Z WARN login_failed user=demo src=198.51.100.20
+2026-01-01T09:01:12Z INFO login_blocked user=demo src=198.51.100.20

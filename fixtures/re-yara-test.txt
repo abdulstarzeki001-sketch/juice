@@ -1,0 +1,4 @@
+Synthetic marker classification test
+Positive text: MATCH
+Negative text: NO MATCH
+No malware signatures or live samples used.

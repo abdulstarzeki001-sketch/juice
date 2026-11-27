@@ -1,0 +1,31 @@
+{
+  "case": "LAB-RE-08",
+  "scope": "locally compiled benign program and synthetic memory file",
+  "pe": {
+    "machine": "x86-64",
+    "format": "PE32+",
+    "sections": 18,
+    "sha256": "5183f5d4b6e1932e804f2b8ad02fb3b2492025a395e122863956073a7b9d9124"
+  },
+  "elf": {
+    "format": "ELF64",
+    "sha256": "bc31a4ce61e19b0992f9c872c41914d4b6821d8c14d31eb1e6391c9e9d9784aa"
+  },
+  "memory": {
+    "bytes": 8192,
+    "record_offset": 4096,
+    "record_bytes": 16,
+    "file_layer_test": "PASS",
+    "synthetic": true
+  },
+  "gui": {
+    "cutter": "file window observed",
+    "ghidra": "startup only; main project not confirmed"
+  },
+  "limitations": [
+    "No full OS memory dump analyzed",
+    "Windows program not executed",
+    "No live malware",
+    "24-hour stability not established"
+  ]
+}

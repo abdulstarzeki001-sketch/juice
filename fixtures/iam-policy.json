@@ -1,0 +1,10 @@
+{
+  "analyst": [
+    "read_events"
+  ],
+  "administrator": [
+    "read_events",
+    "manage_users"
+  ],
+  "guest": []
+}

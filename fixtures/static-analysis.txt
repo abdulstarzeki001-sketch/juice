@@ -1,0 +1,5 @@
+Benign training binary analysis: read-only inspection.
+Artifact: system /usr/bin/true (known local program).
+Use file /usr/bin/true and readelf -h /usr/bin/true.
+Do not execute unknown samples.
+Check architecture, file format and hash before analysis.

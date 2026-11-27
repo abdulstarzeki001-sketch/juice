@@ -1,0 +1,773 @@
+[
+  {
+    "id": "01",
+    "title": "Web Security / OWASP",
+    "ar": "أمن الويب",
+    "file": "http-headers.txt",
+    "question": "أي ترويسة تمنع تضمين الصفحة داخل إطار؟",
+    "options": [
+      "X-Frame-Options: DENY",
+      "Content-Type",
+      "Cache-Control"
+    ],
+    "answer": 0,
+    "explain": "منع الإطارات يقلل خطر Clickjacking؛ CSP frame-ancestors يضيف حماية حديثة."
+  },
+  {
+    "id": "02",
+    "title": "SOC & Log Analysis",
+    "ar": "تحليل السجلات",
+    "file": "auth.log",
+    "question": "كم محاولة دخول فاشلة قبل الحظر؟",
+    "options": [
+      "1",
+      "3",
+      "5"
+    ],
+    "answer": 1,
+    "explain": "تكرار الفشل من المصدر نفسه مؤشر يحتاج للتحقق وربط الأحداث."
+  },
+  {
+    "id": "03",
+    "title": "Digital Forensics",
+    "ar": "الأدلة الرقمية",
+    "file": "sha256.json",
+    "question": "ما الغرض من SHA-256 في حفظ الأدلة؟",
+    "options": [
+      "تشفير الملف",
+      "إثبات سلامة المحتوى ومقارنة البصمة",
+      "إزالة السجلات"
+    ],
+    "answer": 1,
+    "explain": "البصمة تساعد على اكتشاف التغيير ولا تثبت مصدر الملف بمفردها."
+  },
+  {
+    "id": "04",
+    "title": "Network Defense",
+    "ar": "دفاع الشبكات",
+    "file": "network.csv",
+    "question": "كم اتصالاً تم رفضه في العينة؟",
+    "options": [
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": 1,
+    "explain": "راجع قرارات السماح والمنع وفق سياسة الوصول."
+  },
+  {
+    "id": "05",
+    "title": "Secure Coding",
+    "ar": "مراجعة الشيفرة",
+    "file": "secure-code.txt",
+    "question": "ما الممارسة الأفضل للاستعلامات؟",
+    "options": [
+      "دمج المدخل مباشرة في SQL",
+      "استعلامات ذات معاملات منفصلة",
+      "تعطيل التحقق"
+    ],
+    "answer": 1,
+    "explain": "فصل البيانات عن بنية الاستعلام يقلل خطر حقن SQL."
+  },
+  {
+    "id": "06",
+    "title": "Incident Response",
+    "ar": "الاستجابة للحوادث",
+    "file": "incident.json",
+    "question": "ما الخطوة المناسبة بعد تأكيد مؤشر الحادث؟",
+    "options": [
+      "حذف الأدلة",
+      "توثيق وتقييم واحتواء وفق خطة الاستجابة",
+      "إيقاف جميع الأنظمة دون تقييم"
+    ],
+    "answer": 1,
+    "explain": "حافظ على الأدلة وحدد النطاق قبل إجراءات الاحتواء."
+  },
+  {
+    "id": "07",
+    "title": "Risk & Asset Management",
+    "ar": "إدارة المخاطر والأصول",
+    "file": "inventory.json",
+    "question": "أي خاصية تربط الأصل بالمسؤول عنه؟",
+    "options": [
+      "owner",
+      "name",
+      "exposure"
+    ],
+    "answer": 0,
+    "explain": "سجل الأصول والمسؤوليات أساس تقييم المخاطر والضوابط."
+  },
+  {
+    "id": "08",
+    "title": "Integrity Verification",
+    "ar": "التحقق من السلامة",
+    "file": "sample.txt",
+    "question": "إذا تغيرت بصمة الملف عن المرجع، ماذا تفعل؟",
+    "options": [
+      "اعتماد الملف مباشرة",
+      "توثيق الاختلاف والتحقق من المصدر",
+      "تجاهل الاختلاف"
+    ],
+    "answer": 1,
+    "explain": "قارن بالمرجع الموثوق وسجل النتائج قبل أي استنتاج."
+  },
+  {
+    "id": "09",
+    "title": "API Security",
+    "ar": "أمن واجهات API",
+    "file": "http-headers.txt",
+    "question": "ماذا يعني HTTP 401 عادة؟",
+    "options": [
+      "بيانات اعتماد مفقودة أو غير صالحة",
+      "نجاح الطلب",
+      "المسار غير موجود"
+    ],
+    "answer": 0,
+    "explain": "المصادقة تختلف عن التفويض؛ 403 يعني رفض الوصول."
+  },
+  {
+    "id": "10",
+    "title": "Security Architecture",
+    "ar": "هندسة الحماية",
+    "file": "inventory.json",
+    "question": "ما الاختيار الأنسب لخدمة تدريب محلية؟",
+    "options": [
+      "تعريضها للإنترنت",
+      "حصرها على loopback وعزل بيانات التدريب",
+      "استخدام Root دائماً"
+    ],
+    "answer": 1,
+    "explain": "تقليل سطح التعرض وتطبيق أقل الصلاحيات يحمي بيئة العمل."
+  },
+  {
+    "id": "11",
+    "title": "Web Security Audit",
+    "ar": "تدقيق تطبيقات الويب",
+    "file": "web-audit.txt",
+    "question": "ما الضابط الناقص للردود الحساسة؟",
+    "options": [
+      "Cache-Control: no-store",
+      "تعطيل المصادقة",
+      "إزالة HttpOnly"
+    ],
+    "answer": 0,
+    "explain": "حدد الضابط الناقص وسجل أثره."
+  },
+  {
+    "id": "12",
+    "title": "SOC Triage",
+    "ar": "فرز التنبيهات الأمنية",
+    "file": "soc-events.json",
+    "question": "أي حدث أولى بالمراجعة وفق الشدة؟",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 1,
+    "explain": "ابدأ بالتنبيه عالي الشدة مع التحقق من السياق."
+  },
+  {
+    "id": "13",
+    "title": "Forensic Timeline",
+    "ar": "بناء التسلسل الزمني للأدلة",
+    "file": "forensic-timeline.csv",
+    "question": "متى عُدّل الملف؟",
+    "options": [
+      "09:00",
+      "09:04",
+      "09:10"
+    ],
+    "answer": 1,
+    "explain": "اربط أوقات الإنشاء والتعديل وتسجيل البصمة."
+  },
+  {
+    "id": "14",
+    "title": "Backup & Recovery",
+    "ar": "النسخ الاحتياطي والاستعادة",
+    "file": "backup-policy.txt",
+    "question": "ما الاختبار الناقص؟",
+    "options": [
+      "اختبار الاستعادة",
+      "إزالة النسخة غير المتصلة",
+      "تعطيل النسخ"
+    ],
+    "answer": 0,
+    "explain": "النسخة غير المختبرة لا تضمن استعادة ناجحة."
+  },
+  {
+    "id": "15",
+    "title": "IAM & RBAC",
+    "ar": "إدارة الهوية والصلاحيات",
+    "file": "iam-policy.json",
+    "question": "أي دور يستطيع إدارة المستخدمين؟",
+    "options": [
+      "guest",
+      "analyst",
+      "administrator"
+    ],
+    "answer": 2,
+    "explain": "قيد الامتيازات حسب الحاجة الفعلية."
+  },
+  {
+    "id": "16",
+    "title": "Supply Chain Review",
+    "ar": "أمن سلسلة التوريد البرمجية",
+    "file": "dependency-review.txt",
+    "question": "أي حزمة تتطلب خطة استبدال ذات أولوية؟",
+    "options": [
+      "package-alpha",
+      "package-gamma",
+      "لا توجد"
+    ],
+    "answer": 1,
+    "explain": "البرمجيات غير المدعومة تحتاج تقييم خطر وخطة معالجة."
+  },
+  {
+    "id": "17",
+    "title": "Cloud Security",
+    "ar": "تدقيق أمن التخزين السحابي",
+    "file": "cloud-policy.json",
+    "question": "ما الضابط غير المفعّل؟",
+    "options": [
+      "التشفير",
+      "سجلات التدقيق",
+      "منع الوصول العام"
+    ],
+    "answer": 1,
+    "explain": "السجلات تساعد في التحقيق والمساءلة."
+  },
+  {
+    "id": "18",
+    "title": "Privacy & Governance",
+    "ar": "حوكمة البيانات والخصوصية",
+    "file": "privacy-review.txt",
+    "question": "ما الإجراء المفقود؟",
+    "options": [
+      "تحديد الغرض",
+      "تحديد مدة الاحتفاظ",
+      "إجراء الحذف"
+    ],
+    "answer": 2,
+    "explain": "يجب تنفيذ سياسة الاحتفاظ وإثبات التخلص الآمن."
+  },
+  {
+    "id": "19",
+    "title": "Offline Packet Analysis",
+    "ar": "تحليل حزم الشبكة دون اتصال",
+    "file": "packet-summary.csv",
+    "question": "كم حزمة تتجه إلى المنفذ 53؟",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 1,
+    "explain": "حلل ملف PCAP المحلي دون إرسال حركة للشبكة.",
+    "download": "training.pcap"
+  },
+  {
+    "id": "20",
+    "title": "Threat Modeling",
+    "ar": "نمذجة التهديدات",
+    "file": "threat-model.txt",
+    "question": "ما الضابط الناقص في النموذج؟",
+    "options": [
+      "المصادقة",
+      "أقل الصلاحيات",
+      "سجل التدقيق"
+    ],
+    "answer": 2,
+    "explain": "حدد حدود الثقة والضوابط المتبقية."
+  },
+  {
+    "id": "21",
+    "title": "Juice Shop Readiness",
+    "ar": "تهيئة مختبر Juice Shop",
+    "file": "juice-shop-readiness.txt",
+    "question": "ما حالة البيئة حالياً؟",
+    "options": [
+      "حاوية عاملة",
+      "تهيئة فقط؛ التشغيل مؤجل",
+      "خدمة عامة"
+    ],
+    "answer": 1,
+    "explain": "يجب تخصيص موارد كافية وعزل بيئة التدريب قبل تشغيلها."
+  },
+  {
+    "id": "22",
+    "title": "WebGoat Readiness",
+    "ar": "تهيئة مختبر WebGoat",
+    "file": "webgoat-readiness.txt",
+    "question": "ما شرط تشغيل البيئة؟",
+    "options": [
+      "نشرها للعموم",
+      "ربط بيانات الإنتاج",
+      "بيئة تدريب معزولة"
+    ],
+    "answer": 2,
+    "explain": "احصر بيئة التدريب في نطاق مستقل ولا تستخدم بيانات حقيقية."
+  },
+  {
+    "id": "23",
+    "title": "Advanced DFIR",
+    "ar": "الأدلة الجنائية وسلسلة الحيازة",
+    "file": "evidence-custody.json",
+    "question": "ما الضابط عند نقل الدليل؟",
+    "options": [
+      "تغيير محتواه",
+      "مقارنة البصمة قبل وبعد النقل",
+      "حذف سجل الحيازة"
+    ],
+    "answer": 1,
+    "explain": "سلسلة الحيازة توثق المسؤوليات وسلامة الدليل."
+  },
+  {
+    "id": "24",
+    "title": "SOC Investigation",
+    "ar": "تحقيق SOC متعدد المصادر",
+    "file": "soc-case.json",
+    "question": "أي مصدر سجل إجراء تقييد الحساب؟",
+    "options": [
+      "auth",
+      "policy",
+      "audit"
+    ],
+    "answer": 1,
+    "explain": "اربط أحداث المصادقة والسياسات والتدقيق زمنياً."
+  },
+  {
+    "id": "25",
+    "title": "Static Binary Analysis",
+    "ar": "التحليل الساكن للبرمجيات",
+    "file": "static-analysis.txt",
+    "question": "أي إجراء مناسب لعينة مجهولة؟",
+    "options": [
+      "تشغيلها فوراً",
+      "تحليل البنية والبصمة دون تشغيل",
+      "منحها صلاحيات root"
+    ],
+    "answer": 1,
+    "explain": "ابدأ بتحليل ساكن؛ التنفيذ الديناميكي يتطلب بيئة عزل مستقلة."
+  },
+  {
+    "id": "26",
+    "title": "Security Reporting",
+    "ar": "إعداد التقارير الأمنية",
+    "file": "report-template.txt",
+    "question": "ما الذي يثبت معالجة الملاحظة؟",
+    "options": [
+      "عنوان التقرير",
+      "اختبار التحقق بعد الإصلاح",
+      "تغيير لون الواجهة"
+    ],
+    "answer": 1,
+    "explain": "اربط الملاحظة بالدليل والأثر والمعالجة وإعادة الاختبار."
+  },
+  {
+    "id": "27",
+    "title": "Scenario Management",
+    "ar": "إدارة سيناريوهات التدريب",
+    "file": "scenario-catalog.json",
+    "question": "أي سيناريو يضم الوحدة 23؟",
+    "options": [
+      "SOC incident",
+      "Forensic chain",
+      "Secure architecture"
+    ],
+    "answer": 1,
+    "explain": "اربط نتائج الوحدات بهدف تدريبي واضح."
+  },
+  {
+    "id": "28",
+    "title": "Reliability Testing",
+    "ar": "اختبار الاستقرار والقبول",
+    "file": "stability-plan.txt",
+    "question": "أي اختبار لا يزال معلقاً؟",
+    "options": [
+      "التحقق من المسار",
+      "اختبار طويل الأمد",
+      "بصمات الأدلة"
+    ],
+    "answer": 1,
+    "explain": "الاختبار القصير لا يثبت الاستقرار طويل الأمد."
+  },
+  {
+    "id": "29",
+    "title": "ELF Identification",
+    "ar": "تحديد بنية ELF",
+    "file": "re-file-types.txt",
+    "question": "أي نسخة تحتفظ بمعلومات التصحيح؟",
+    "options": [
+      "training-debug",
+      "training-stripped",
+      "كل الملفات النصية"
+    ],
+    "answer": 0,
+    "explain": "قارن مخرجات file قبل التحليل."
+  },
+  {
+    "id": "30",
+    "title": "ELF Header",
+    "ar": "قراءة ترويسة الملف التنفيذي",
+    "file": "re-elf-header.txt",
+    "question": "أي حقل يحدد معمارية المعالج؟",
+    "options": [
+      "Machine",
+      "Version فقط",
+      "OS/ABI فقط"
+    ],
+    "answer": 0,
+    "explain": "ترويسة ELF تحدد المعمارية ونوع الملف ونقطة الدخول."
+  },
+  {
+    "id": "31",
+    "title": "Symbols & Debugging",
+    "ar": "تحليل الرموز ومعلومات التصحيح",
+    "file": "re-symbols.txt",
+    "question": "ما فائدة جدول الرموز في عينة التدريب؟",
+    "options": [
+      "تحديد أسماء الدوال ومواقعها",
+      "تغيير صلاحيات النظام",
+      "حذف البصمات"
+    ],
+    "answer": 0,
+    "explain": "الرموز تسهل ربط الشيفرة بالسلوك."
+  },
+  {
+    "id": "32",
+    "title": "Disassembly",
+    "ar": "قراءة التعليمات المجمعة",
+    "file": "re-disassembly.txt",
+    "question": "ما الأداة التي أنتجت هذه التعليمات؟",
+    "options": [
+      "objdump",
+      "sha256sum",
+      "jq"
+    ],
+    "answer": 0,
+    "explain": "قارن التعليمات بالدالة الموجودة في الشيفرة المصدرية."
+  },
+  {
+    "id": "33",
+    "title": "Source Comparison",
+    "ar": "مقارنة المصدر بالملف التنفيذي",
+    "file": "re-sample.c.txt",
+    "question": "ما قاعدة الحساب في العينة؟",
+    "options": [
+      "x * 3 + 7",
+      "x + 3",
+      "x * 7"
+    ],
+    "answer": 0,
+    "explain": "العينة برنامج حسابي غير مؤذٍ، ولا يتصل بالشبكة."
+  },
+  {
+    "id": "34",
+    "title": "Binary Integrity",
+    "ar": "سلامة الملفات التنفيذية",
+    "file": "re-binary-hashes.txt",
+    "question": "لماذا تختلف البصمتان رغم تطابق الوظيفة؟",
+    "options": [
+      "اختلاف البناء والتحسين والرموز",
+      "تطابق كل البايتات",
+      "تغيير الشبكة"
+    ],
+    "answer": 0,
+    "explain": "البصمة تصف المحتوى الفعلي لا الوظيفة وحدها."
+  },
+  {
+    "id": "35",
+    "title": "Dynamic Behavior",
+    "ar": "مقارنة السلوك المتوقع والفعلي",
+    "file": "re-runtime.txt",
+    "question": "ما ناتج المدخل 8؟",
+    "options": [
+      "19",
+      "31",
+      "13"
+    ],
+    "answer": 1,
+    "explain": "تم تشغيل البرنامج التدريبي الثابت داخل نطاق معزول ومقارنة المخرجات."
+  },
+  {
+    "id": "36",
+    "title": "Defensive Validation",
+    "ar": "التحقق الدفاعي الآلي",
+    "file": "re-validation.txt",
+    "question": "ما نطاق محرك التحقق؟",
+    "options": [
+      "خدمات التدريب المحلية الثابتة وسلامة الأدلة",
+      "أهداف إنترنت عشوائية",
+      "تشغيل ملفات مجهولة"
+    ],
+    "answer": 0,
+    "explain": "التحقق يقيس الاستجابة والعزل وسلامة البيانات دون استغلال ثغرات."
+  },
+  {
+    "id": "37",
+    "title": "Behavior Telemetry",
+    "ar": "تحليل محاكاة سلوك البرمجيات",
+    "file": "re-sim-events.json",
+    "question": "كم تنبيهاً عالي الشدة في السجلات؟",
+    "options": [
+      "1",
+      "2",
+      "5"
+    ],
+    "answer": 0,
+    "explain": "هذه بيانات تعليمية مولدة وليست نتيجة تشغيل برمجية خبيثة."
+  },
+  {
+    "id": "38",
+    "title": "Evidence Triage",
+    "ar": "فرز الأدلة والاستجابة",
+    "file": "re-triage.txt",
+    "question": "ما أول إجراء مناسب للأدلة؟",
+    "options": [
+      "حفظ السجلات وتقييم السياق",
+      "حذفها",
+      "اعتبار كل تنبيه مؤكداً"
+    ],
+    "answer": 0,
+    "explain": "حافظ على الأدلة وحدد مستوى الثقة."
+  },
+  {
+    "id": "39",
+    "title": "False Positive Review",
+    "ar": "مراجعة الإنذارات الكاذبة",
+    "file": "re-false-positive.json",
+    "question": "أي تنبيه مصنف إنذاراً كاذباً؟",
+    "options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer": 1,
+    "explain": "لا تكفي شدة التنبيه وحدها لإثبات حادث."
+  },
+  {
+    "id": "40",
+    "title": "Investigation Reporting",
+    "ar": "توثيق التحقيق والتحقق",
+    "file": "re-case-report.txt",
+    "question": "ما قيد التقرير الأساسي؟",
+    "options": [
+      "بيانات حادث حقيقي",
+      "محاكاة اصطناعية فقط",
+      "فحص شامل للإنترنت"
+    ],
+    "answer": 1,
+    "explain": "افصل الحقائق الموثقة عن استنتاجات التدريب."
+  },
+  {
+    "id": "41",
+    "title": "Memory Layout",
+    "ar": "تحليل بنية الذاكرة الاصطناعية",
+    "file": "re-memory-layout.txt",
+    "question": "ما قيمة الحقل value بالتمثيل العشري؟",
+    "options": [
+      "7",
+      "42",
+      "1"
+    ],
+    "answer": 1,
+    "explain": "البايت 2a يمثل العدد 42. هذه بنية مصطنعة وليست ذاكرة عملية حقيقية."
+  },
+  {
+    "id": "42",
+    "title": "Protocol Decoding",
+    "ar": "تحليل البروتوكولات من PCAP",
+    "file": "re-offline-protocol.txt",
+    "question": "كم إطاراً في الالتقاط التدريبي؟",
+    "options": [
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explain": "تم فك الملف محلياً باستخدام TShark دون إرسال حزم."
+  },
+  {
+    "id": "43",
+    "title": "Debug Types",
+    "ar": "قراءة أنواع الدوال باستخدام GDB",
+    "file": "re-debug-types.txt",
+    "question": "ما الدالة التي يجري فحص نوعها؟",
+    "options": [
+      "score",
+      "login",
+      "connect"
+    ],
+    "answer": 0,
+    "explain": "قراءة معلومات التصحيح تساعد على فهم المعاملات ونوع الإرجاع."
+  },
+  {
+    "id": "44",
+    "title": "Behavior Regression",
+    "ar": "اختبارات صحة سلوك البرنامج",
+    "file": "re-unit-results.txt",
+    "question": "هل تطابقت النتائج الثلاث مع المرجع؟",
+    "options": [
+      "نعم",
+      "لا",
+      "لا توجد نتائج"
+    ],
+    "answer": 0,
+    "explain": "مقارنة السلوك المتوقع بالفعلي خطوة أساسية في تصحيح البرمجيات."
+  },
+  {
+    "id": "45",
+    "title": "YARA Classification",
+    "ar": "تصنيف عينة نصية",
+    "file": "re-yara-test.txt",
+    "question": "ما نتيجة العينة السلبية؟",
+    "options": [
+      "NO MATCH",
+      "MATCH",
+      "غير معروفة"
+    ],
+    "answer": 0,
+    "explain": "العينة الضابطة لا تحتوي على العلامة التدريبية."
+  },
+  {
+    "id": "46",
+    "title": "Tool Readiness",
+    "ar": "اختيار أدوات التحليل",
+    "file": "re-tool-inventory.txt",
+    "question": "ما الأداة التي تم اختبار واجهتها النصية فقط دون صورة ذاكرة كاملة؟",
+    "options": [
+      "Volatility 3",
+      "YARA",
+      "TShark"
+    ],
+    "answer": 0,
+    "explain": "نجاح تشغيل الأداة لا يثبت نجاح تحليل صورة ذاكرة."
+  },
+  {
+    "id": "47",
+    "title": "Ghidra Analysis",
+    "ar": "تحليل Ghidra العملي",
+    "file": "re-v7-ghidra.txt",
+    "question": "هل نجح حفظ مشروع التحليل؟",
+    "options": [
+      "نعم",
+      "لا",
+      "غير معروف"
+    ],
+    "answer": 0,
+    "explain": "نجح التحليل والحفظ لعينة التدريب المحلية."
+  },
+  {
+    "id": "48",
+    "title": "Rizin Symbols",
+    "ar": "تحليل الرموز باستخدام Rizin",
+    "file": "re-v7-rizin.txt",
+    "question": "ما الدالة الموجودة في التقرير؟",
+    "options": [
+      "score",
+      "network",
+      "login"
+    ],
+    "answer": 0,
+    "explain": "تمت قراءة جدول الرموز دون تشغيل العينة."
+  },
+  {
+    "id": "49",
+    "title": "Binary Comparison",
+    "ar": "مقارنة نسختين تنفيذيتين",
+    "file": "re-v7-comparison.json",
+    "question": "أي نسخة أصغر حجماً؟",
+    "options": [
+      "training-debug",
+      "training-stripped",
+      "متساويتان"
+    ],
+    "answer": 1,
+    "explain": "اختلاف إعدادات البناء والرموز يغير الحجم والبصمة."
+  },
+  {
+    "id": "50",
+    "title": "Case Documentation",
+    "ar": "توثيق قضية الهندسة العكسية",
+    "file": "re-v7-report.txt",
+    "question": "ما القيد الذي لم يختبر بعد؟",
+    "options": [
+      "استيراد Ghidra",
+      "تحليل صورة ذاكرة كاملة",
+      "قراءة الرموز"
+    ],
+    "answer": 1,
+    "explain": "التقرير يميز النتائج المثبتة عن الاختبارات المتبقية."
+  },
+  {
+    "id": "51",
+    "title": "PE File Structure",
+    "ar": "تحليل بنية ملفات Windows PE",
+    "file": "re-v8-pe.txt",
+    "question": "ما صيغة الملف التنفيذي للعينة؟",
+    "options": [
+      "PE32+ x86-64",
+      "ملف نصي",
+      "ELF"
+    ],
+    "answer": 0,
+    "explain": "تم بناء العينة من برنامج حسابي محلي وفحص أقسامها دون تشغيلها."
+  },
+  {
+    "id": "52",
+    "title": "ELF Sections",
+    "ar": "قراءة أقسام ELF",
+    "file": "re-v8-elf.txt",
+    "question": "ما الأداة التي قرأت ترويسة ELF؟",
+    "options": [
+      "readelf",
+      "YARA",
+      "sqlite"
+    ],
+    "answer": 0,
+    "explain": "تم تحليل أقسام الملف التنفيذي المحلي قراءة فقط."
+  },
+  {
+    "id": "53",
+    "title": "Volatility File Layer",
+    "ar": "قراءة صورة ذاكرة اصطناعية",
+    "file": "re-v8-memory.txt",
+    "question": "ما حجم صورة التدريب؟",
+    "options": [
+      "8192 بايت",
+      "16 بايت",
+      "1 GiB"
+    ],
+    "answer": 0,
+    "explain": "تأكدت القراءة باستخدام FileLayer؛ هذه ليست صورة ذاكرة نظام تشغيل."
+  },
+  {
+    "id": "54",
+    "title": "GUI Readiness",
+    "ar": "تقييم جاهزية الأدوات الرسومية",
+    "file": "re-v8-gui.txt",
+    "question": "أي نافذة فتحت الملف التدريبي في الاختبار؟",
+    "options": [
+      "Cutter",
+      "Ghidra project",
+      "Volatility"
+    ],
+    "answer": 0,
+    "explain": "ظهور نافذة Cutter مثبت؛ جاهزية مشروع Ghidra الرسومي غير مؤكدة."
+  },
+  {
+    "id": "55",
+    "title": "Forensic Report",
+    "ar": "قراءة تقرير التحقيق الموحد",
+    "file": "re-v8-report.json",
+    "question": "هل تم تشغيل ملف Windows؟",
+    "options": [
+      "نعم",
+      "لا",
+      "غير موثق"
+    ],
+    "answer": 1,
+    "explain": "تم فحص البنية والبصمة دون تنفيذ الملف."
+  }
+]

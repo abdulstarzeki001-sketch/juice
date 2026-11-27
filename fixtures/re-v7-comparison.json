@@ -1,0 +1,26 @@
+{
+  "case": "LAB-RE-07",
+  "scope": "Locally created benign arithmetic program only",
+  "artifacts": [
+    {
+      "name": "training-debug",
+      "bytes": 17400,
+      "sha256": "bc31a4ce61e19b0992f9c872c41914d4b6821d8c14d31eb1e6391c9e9d9784aa"
+    },
+    {
+      "name": "training-stripped",
+      "bytes": 14472,
+      "sha256": "76715d0e0bfa798bab284d3fcb3c3bbb1e84a020309924e6de2e3fb782535afe"
+    }
+  ],
+  "checks": {
+    "ghidra_headless": "analysis and project save succeeded",
+    "rizin": "symbol score found",
+    "runtime": "three reference outputs verified in earlier test"
+  },
+  "limitations": [
+    "Cutter GUI not tested",
+    "Volatility full memory image not analyzed",
+    "No real malware executed"
+  ]
+}

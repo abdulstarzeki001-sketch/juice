@@ -1,0 +1,6 @@
+Read-only symbol/type inspection of our arithmetic training binary.
+All functions matching regular expression "score":
+
+File reverse-lab/sample.c:
+2:	static unsigned int score(unsigned int);
+type = unsigned int (unsigned int)

@@ -1,0 +1,2 @@
+Volatility FileLayer: PASS; 8192-byte synthetic image, offset 4096, 16-byte record verified.
+No operating-system memory image or real process memory used.

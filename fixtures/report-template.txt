@@ -1,0 +1,7 @@
+Security assessment report
+Scope: synthetic STAR lab
+Finding: missing audit logging
+Evidence: cloud-policy.json
+Risk: reduced investigation capability
+Remediation: enable and review logging
+Verification: check audit events after change

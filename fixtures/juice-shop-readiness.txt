@@ -1,0 +1,5 @@
+OWASP Juice Shop - deployment readiness, not running
+Use a dedicated disposable training VM or isolated container.
+No production data, no public listener.
+Current available RAM: approximately 505 MiB; deployment deferred.
+Official project: https://owasp.org/www-project-juice-shop/

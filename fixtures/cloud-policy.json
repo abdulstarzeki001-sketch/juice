@@ -1,0 +1,8 @@
+{
+  "storage": {
+    "public_access": false,
+    "encryption": true,
+    "audit_logging": false
+  },
+  "environment": "training"
+}

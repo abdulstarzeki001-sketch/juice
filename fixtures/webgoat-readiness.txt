@@ -1,0 +1,5 @@
+OWASP WebGoat - deployment readiness, not running
+Use a dedicated isolated training environment.
+No access to real accounts or production data.
+Current available RAM: approximately 505 MiB; deployment deferred.
+Official project: https://owasp.org/www-project-webgoat/

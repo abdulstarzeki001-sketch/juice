@@ -1,0 +1,7 @@
+STAR REVERSE ENGINEERING — LAB-RE-07
+Scope: locally created arithmetic program.
+Ghidra analysis/import/save: PASS
+Rizin symbol inspection: PASS
+Two distinct binary hashes recorded.
+Earlier isolated runtime test: 3/3 matching values.
+Limitations: Cutter GUI and full Volatility memory image not tested.

@@ -1,0 +1,6 @@
+Case LAB-RE-06
+Scope: synthetic behavior telemetry
+Evidence: re-sim-events.json
+Findings: one high-severity training event
+Next step: verify evidence and document classification
+Limitations: no live malware or real incident

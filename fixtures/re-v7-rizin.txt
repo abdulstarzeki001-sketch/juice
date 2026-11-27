@@ -1,0 +1,2 @@
+Rizin read-only inspection of benign training-debug
+ 12 0x00001139 0x00001139 LOCAL  FUNC     21     score

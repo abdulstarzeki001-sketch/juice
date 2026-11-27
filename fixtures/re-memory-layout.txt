@@ -1,0 +1,6 @@
+Synthetic 16-byte record (not live memory)
+Layout: magic[4], version uint32, value uint32, count uint32; little endian
+0000: 53 54 41 52
+0004: 01 00 00 00
+0008: 2a 00 00 00
+000c: 07 00 00 00

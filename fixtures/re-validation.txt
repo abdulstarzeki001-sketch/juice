@@ -1,0 +1,1 @@
+Scope: fixed localhost training service health, fixture hashes, and container route configuration. No exploit execution, external targets, or unknown binaries.

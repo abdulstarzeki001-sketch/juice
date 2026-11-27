@@ -1,0 +1,89 @@
+{
+  "version": "V8.0",
+  "generated_at": "2026-11-27T11:24:38.138935+00:00",
+  "recovery": {
+    "analysis-ready": "restored and guest screen verified",
+    "v8-pre-recovery": "restored; guest running",
+    "snapshots": 4
+  },
+  "ghidra_gui": "User Agreement displayed; user acceptance required",
+  "memory_analysis": "synthetic 8192-byte image only; full OS image untested",
+  "health": [
+    {
+      "service": "api",
+      "samples": 18,
+      "successes": 18,
+      "first": "2026-11-27T03:20:54.376051+00:00",
+      "last": "2026-11-27T11:24:03.841742+00:00",
+      "max_gap_minutes": 421.8
+    },
+    {
+      "service": "juice-shop",
+      "samples": 10,
+      "successes": 10,
+      "first": "2026-11-27T04:01:29.137855+00:00",
+      "last": "2026-11-27T11:24:03.845670+00:00",
+      "max_gap_minutes": 421.8
+    },
+    {
+      "service": "lab",
+      "samples": 18,
+      "successes": 18,
+      "first": "2026-11-27T03:20:54.378135+00:00",
+      "last": "2026-11-27T11:24:03.843849+00:00",
+      "max_gap_minutes": 421.8
+    },
+    {
+      "service": "monitor",
+      "samples": 18,
+      "successes": 18,
+      "first": "2026-11-27T03:20:54.377338+00:00",
+      "last": "2026-11-27T11:24:03.843203+00:00",
+      "max_gap_minutes": 421.8
+    },
+    {
+      "service": "soc",
+      "samples": 18,
+      "successes": 18,
+      "first": "2026-11-27T03:20:54.379014+00:00",
+      "last": "2026-11-27T11:24:03.844353+00:00",
+      "max_gap_minutes": 421.8
+    },
+    {
+      "service": "webgoat",
+      "samples": 10,
+      "successes": 10,
+      "first": "2026-11-27T04:01:29.144392+00:00",
+      "last": "2026-11-27T11:24:03.851004+00:00",
+      "max_gap_minutes": 421.8
+    },
+    {
+      "service": "webwolf",
+      "samples": 10,
+      "successes": 10,
+      "first": "2026-11-27T04:01:29.240815+00:00",
+      "last": "2026-11-27T11:24:03.861679+00:00",
+      "max_gap_minutes": 421.8
+    }
+  ],
+  "continuous_24h": "NOT ESTABLISHED",
+  "note": "Sampling gaps are unknown periods, not proven outages or successes.",
+  "backup": {
+    "path": "<LOCAL_VM_BACKUP>",
+    "type": "independent cold copy on same host disk",
+    "size_mib": 722,
+    "qcow2_check": "PASS",
+    "byte_comparison": "PASS",
+    "checksum_verification": "7/7",
+    "original_guest_reboot": "login screen confirmed",
+    "backup_boot_test": "not performed",
+    "off_device_copy": "not performed"
+  },
+  "followup_monitoring": {
+    "samples": 200,
+    "successes": 200,
+    "max_gap_after_timer_change_minutes": 30.89,
+    "continuous_24h": "NOT ESTABLISHED"
+  },
+  "report_scope": "Historical original Parrot installation, not new clone"
+}

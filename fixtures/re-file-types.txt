@@ -1,0 +1,2 @@
+reverse-lab/training-debug:    ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=941b87efeea231672b6aaf2131a128f428c1e953, for GNU/Linux 3.2.0, with debug_info, not stripped
+reverse-lab/training-stripped: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=ca35aa763076702b8ba28348c5827de1605fd1a7, for GNU/Linux 3.2.0, stripped

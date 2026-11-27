@@ -1,0 +1,5 @@
+Training application configuration (synthetic)
+Route /account: authentication required
+Session cookie: Secure; HttpOnly; SameSite=Lax
+Response policy: frame-ancestors none
+Finding: sensitive responses missing Cache-Control: no-store

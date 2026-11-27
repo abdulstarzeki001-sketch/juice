@@ -1,0 +1,5 @@
+Ghidra headless analysis of locally created training-debug
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file://~/juice/reverse-lab/training-debug (HeadlessAnalyzer)  
+INFO  REPORT: Save succeeded for: /training-debug (STAR_Training:/training-debug) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
